@@ -1,0 +1,159 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 260" width="900" height="260" role="img" aria-label="Shivam Rathod — Above the Gray Fog">
+  <defs>
+    <linearGradient id="voidBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#040611"/>
+      <stop offset="50%" stop-color="#09071a"/>
+      <stop offset="100%" stop-color="#050816"/>
+    </linearGradient>
+
+    <radialGradient id="grayFogCenter" cx="50%" cy="48%" r="55%">
+      <stop offset="0%" stop-color="#8A2BE2" stop-opacity="0.22"/>
+      <stop offset="45%" stop-color="#3b2667" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#050816" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="crimsonMoon" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#e11d48" stop-opacity="0.32"/>
+      <stop offset="60%" stop-color="#9f1239" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#050816" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="goldBrass" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#9a7b2c"/>
+      <stop offset="50%" stop-color="#e7c873"/>
+      <stop offset="100%" stop-color="#9a7b2c"/>
+    </linearGradient>
+
+    <linearGradient id="astralLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8A2BE2" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#a78bfa" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#8A2BE2" stop-opacity="0"/>
+    </linearGradient>
+
+    <filter id="softGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <pattern id="astralGrid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#8A2BE2" stroke-width="0.4" stroke-opacity="0.12"/>
+    </pattern>
+
+    <style>
+      .mono { font-family: 'Fira Code', 'JetBrains Mono', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+      .serif { font-family: 'Cinzel', 'Playfair Display', Georgia, 'Times New Roman', serif; }
+      .sans { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+      @keyframes pulseGlow {
+        0%, 100% { opacity: 0.55; }
+        50% { opacity: 1; }
+      }
+      @keyframes floatFog {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(-4px); }
+      }
+      .pulse { animation: pulseGlow 4s ease-in-out infinite; }
+      .fog-float { animation: floatFog 7s ease-in-out infinite; }
+    </style>
+  </defs>
+
+  <!-- Base Void & Grid -->
+  <rect width="900" height="260" rx="14" fill="url(#voidBg)"/>
+  <rect width="900" height="260" rx="14" fill="url(#astralGrid)"/>
+  <ellipse cx="450" cy="128" rx="380" ry="115" fill="url(#grayFogCenter)" class="fog-float"/>
+  <circle cx="775" cy="68" r="78" fill="url(#crimsonMoon)"/>
+
+  <!-- Double Victorian Hairline Border -->
+  <rect x="6" y="6" width="888" height="248" rx="11" fill="none" stroke="#2d2350" stroke-width="1.2"/>
+  <rect x="12" y="12" width="876" height="236" rx="8" fill="none" stroke="url(#goldBrass)" stroke-width="0.7" stroke-opacity="0.45"/>
+
+  <!-- Corner Brass Flourishes -->
+  <g stroke="#d4af37" stroke-width="1.4" fill="none" opacity="0.8">
+    <path d="M 18 32 L 18 18 L 32 18"/>
+    <path d="M 882 32 L 882 18 L 868 18"/>
+    <path d="M 18 228 L 18 242 L 32 242"/>
+    <path d="M 882 228 L 882 242 L 868 242"/>
+    <circle cx="23" cy="23" r="1.5" fill="#d4af37"/>
+    <circle cx="877" cy="23" r="1.5" fill="#d4af37"/>
+    <circle cx="23" cy="237" r="1.5" fill="#d4af37"/>
+    <circle cx="877" cy="237" r="1.5" fill="#d4af37"/>
+  </g>
+
+  <!-- Left Rotating Sefirah Astrolabe Sigil -->
+  <g transform="translate(96, 130)" opacity="0.9">
+    <circle r="62" fill="none" stroke="#8A2BE2" stroke-width="0.8" stroke-opacity="0.35"/>
+    <g>
+      <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="48s" repeatCount="indefinite"/>
+      <circle r="54" fill="none" stroke="url(#goldBrass)" stroke-width="1" stroke-dasharray="6 4 2 4" opacity="0.75"/>
+      <polygon points="0,-49 42.4,24.5 -42.4,24.5" fill="none" stroke="#a78bfa" stroke-width="0.85" stroke-opacity="0.5"/>
+      <polygon points="0,49 42.4,-24.5 -42.4,-24.5" fill="none" stroke="#d4af37" stroke-width="0.85" stroke-opacity="0.45"/>
+    </g>
+    <g>
+      <animateTransform attributeName="transform" type="rotate" from="360 0 0" to="0 0 0" dur="32s" repeatCount="indefinite"/>
+      <circle r="35" fill="none" stroke="#34d399" stroke-width="0.9" stroke-dasharray="3 5" opacity="0.6"/>
+      <rect x="-22" y="-22" width="44" height="44" fill="none" stroke="#8A2BE2" stroke-width="0.8" opacity="0.55"/>
+    </g>
+    <!-- Eye of Mystery / Core -->
+    <path d="M -18 0 Q 0 -13 18 0 Q 0 13 -18 0 Z" fill="#09071a" stroke="#d4af37" stroke-width="1.2"/>
+    <circle cx="0" cy="0" r="5" fill="#8A2BE2" filter="url(#softGlow)"/>
+    <circle cx="0" cy="0" r="2" fill="#e7c873"/>
+  </g>
+
+  <!-- Right Subtle Arcane Constellation & Sequence Seal -->
+  <g transform="translate(804, 130)">
+    <circle r="50" fill="none" stroke="#e11d48" stroke-width="0.8" stroke-opacity="0.35" stroke-dasharray="2 4"/>
+    <circle r="41" fill="#0a081c" fill-opacity="0.85" stroke="#d4af37" stroke-width="1" stroke-opacity="0.65"/>
+    <g>
+      <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="-360 0 0" dur="60s" repeatCount="indefinite"/>
+      <circle cx="0" cy="-41" r="2.2" fill="#34d399"/>
+      <circle cx="35.5" cy="20.5" r="2.2" fill="#a78bfa"/>
+      <circle cx="-35.5" cy="20.5" r="2.2" fill="#e11d48"/>
+    </g>
+    <text x="0" y="-11" text-anchor="middle" class="mono" font-size="8.5" fill="#94a3b8" letter-spacing="1.4">SEQUENCE</text>
+    <text x="0" y="13" text-anchor="middle" class="serif" font-size="26" font-weight="700" fill="#e7c873" filter="url(#softGlow)">V</text>
+    <text x="0" y="28" text-anchor="middle" class="mono" font-size="8" fill="#34d399" letter-spacing="1.2">ARTISAN</text>
+  </g>
+
+  <!-- Subtle Starry Dust -->
+  <g fill="#e2e8f0" class="pulse">
+    <circle cx="240" cy="40" r="1" opacity="0.6"/>
+    <circle cx="660" cy="45" r="1.2" opacity="0.7"/>
+    <circle cx="695" cy="200" r="0.9" opacity="0.5"/>
+    <circle cx="215" cy="212" r="1.1" opacity="0.6"/>
+    <circle cx="520" cy="34" r="0.8" opacity="0.45"/>
+  </g>
+
+  <!-- Center Typography Block -->
+  <g transform="translate(450, 0)">
+    <text x="0" y="54" text-anchor="middle" class="mono" font-size="10.5" fill="#a78bfa" letter-spacing="2.6">SEFIRAH ARCHIVE // PROTOCOL 021 · ABOVE THE GRAY FOG</text>
+
+    <line x1="-185" y1="67" x2="185" y2="67" stroke="url(#astralLine)" stroke-width="1"/>
+
+    <text x="0" y="114" text-anchor="middle" class="serif" font-size="38" font-weight="700" fill="#f8fafc" letter-spacing="5">SHIVAM RATHOD</text>
+
+    <text x="0" y="142" text-anchor="middle" class="mono" font-size="12.5" fill="#d4af37" letter-spacing="1.6">AI &amp; BACKEND SYSTEMS ARCHITECT  ·  PARAGON × HERMIT</text>
+
+    <text x="0" y="169" text-anchor="middle" class="sans" font-size="12" fill="#94a3b8">Bridging local AI models, RAG pipelines &amp; high-concurrency backends.</text>
+
+    <!-- Status Pill Row -->
+    <g transform="translate(-248, 192)">
+      <rect x="0" y="0" width="142" height="26" rx="5" fill="#0f1229" stroke="#2e2654" stroke-width="1"/>
+      <circle cx="13" cy="13" r="3" fill="#34d399"/>
+      <text x="23" y="17" class="mono" font-size="10" fill="#cbd5e1">M.TECH IT · DAVV</text>
+
+      <rect x="152" y="0" width="118" height="26" rx="5" fill="#0f1229" stroke="#2e2654" stroke-width="1"/>
+      <circle cx="165" cy="13" r="3" fill="#8A2BE2"/>
+      <text x="175" y="17" class="mono" font-size="10" fill="#cbd5e1">LOCAL AI / RAG</text>
+
+      <rect x="280" y="0" width="110" height="26" rx="5" fill="#0f1229" stroke="#2e2654" stroke-width="1"/>
+      <circle cx="293" cy="13" r="3" fill="#e7c873"/>
+      <text x="303" y="17" class="mono" font-size="10" fill="#cbd5e1">365D STREAK</text>
+
+      <rect x="400" y="0" width="96" height="26" rx="5" fill="#0f1229" stroke="#2e2654" stroke-width="1"/>
+      <circle cx="413" cy="13" r="3" fill="#e11d48"/>
+      <text x="423" y="17" class="mono" font-size="10" fill="#cbd5e1">@shivamr021</text>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 235" width="900" height="235" role="img" aria-label="Trials and Seals — LeetCode and Competitive Programming Medals">
+  <defs>
+    <linearGradient id="vaultBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050816"/>
+      <stop offset="100%" stop-color="#0b091c"/>
+    </linearGradient>
+
+    <linearGradient id="goldHex" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fde68a"/>
+      <stop offset="50%" stop-color="#d4af37"/>
+      <stop offset="100%" stop-color="#92400e"/>
+    </linearGradient>
+
+    <linearGradient id="violetHex" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ddd6fe"/>
+      <stop offset="50%" stop-color="#8A2BE2"/>
+      <stop offset="100%" stop-color="#4c1d95"/>
+    </linearGradient>
+
+    <linearGradient id="sapphireHex" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#93c5fd"/>
+      <stop offset="50%" stop-color="#2563eb"/>
+      <stop offset="100%" stop-color="#1e3a8a"/>
+    </linearGradient>
+
+    <linearGradient id="emeraldHex" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6ee7b7"/>
+      <stop offset="50%" stop-color="#10b981"/>
+      <stop offset="100%" stop-color="#065f46"/>
+    </linearGradient>
+
+    <linearGradient id="crimsonHex" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fda4af"/>
+      <stop offset="50%" stop-color="#e11d48"/>
+      <stop offset="100%" stop-color="#881337"/>
+    </linearGradient>
+
+    <style>
+      .mono { font-family: 'Fira Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+      .serif { font-family: 'Cinzel', Georgia, 'Times New Roman', serif; }
+      .sans { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    </style>
+  </defs>
+
+  <rect width="900" height="235" rx="14" fill="url(#vaultBg)"/>
+  <rect x="6" y="6" width="888" height="223" rx="11" fill="none" stroke="#28204a" stroke-width="1.2"/>
+
+  <!-- Header Bar -->
+  <path d="M 18 44 L 882 44" stroke="#1e193a" stroke-width="1"/>
+  <circle cx="30" cy="26" r="3.5" fill="#d4af37"/>
+  <text x="44" y="30" class="mono" font-size="11" fill="#e7c873" letter-spacing="1.6">SEALS OF DISCIPLINE // LEETCODE &amp; ARENA MEDALS</text>
+  <text x="872" y="30" text-anchor="end" class="mono" font-size="10.5" fill="#34d399">RANK #279,138 · ACTIVE</text>
+
+  <!-- Medal 1: 365 Days Active -->
+  <g transform="translate(105, 114)">
+    <polygon points="0,-46 40,-23 40,23 0,46 -40,23 -40,-23" fill="#0d1024" stroke="url(#goldHex)" stroke-width="2.2"/>
+    <polygon points="0,-38 33,-19 33,19 0,38 -33,19 -33,-19" fill="none" stroke="#d4af37" stroke-width="0.7" stroke-opacity="0.45"/>
+    <text x="0" y="-4" text-anchor="middle" class="serif" font-size="22" font-weight="700" fill="#fde68a">365</text>
+    <text x="0" y="13" text-anchor="middle" class="mono" font-size="8.5" fill="#d4af37" letter-spacing="1.2">DAYS</text>
+    <circle cx="0" cy="27" r="3" fill="#34d399"/>
+    <text x="0" y="62" text-anchor="middle" class="mono" font-size="10" fill="#f8fafc" font-weight="600">365 Days Seal</text>
+    <text x="0" y="76" text-anchor="middle" class="mono" font-size="9" fill="#34d399">● ACTIVE</text>
+  </g>
+
+  <!-- Medal 2: 200 Days -->
+  <g transform="translate(277, 114)">
+    <polygon points="0,-46 40,-23 40,23 0,46 -40,23 -40,-23" fill="#0d1024" stroke="url(#violetHex)" stroke-width="2"/>
+    <polygon points="0,-38 33,-19 33,19 0,38 -33,19 -33,-19" fill="none" stroke="#a78bfa" stroke-width="0.7" stroke-opacity="0.45"/>
+    <text x="0" y="-4" text-anchor="middle" class="serif" font-size="22" font-weight="700" fill="#ddd6fe">200</text>
+    <text x="0" y="13" text-anchor="middle" class="mono" font-size="8.5" fill="#a78bfa" letter-spacing="1.2">DAYS</text>
+    <text x="0" y="29" text-anchor="middle" class="mono" font-size="8" fill="#64748b">ANNUAL</text>
+    <text x="0" y="62" text-anchor="middle" class="mono" font-size="10" fill="#f8fafc" font-weight="600">200 Days Medal</text>
+    <text x="0" y="76" text-anchor="middle" class="mono" font-size="9" fill="#94a3b8">2025-11-22</text>
+  </g>
+
+  <!-- Medal 3: 100 Days x2 -->
+  <g transform="translate(450, 114)">
+    <polygon points="0,-46 40,-23 40,23 0,46 -40,23 -40,-23" fill="#0d1024" stroke="url(#sapphireHex)" stroke-width="2"/>
+    <polygon points="0,-38 33,-19 33,19 0,38 -33,19 -33,-19" fill="none" stroke="#60a5fa" stroke-width="0.7" stroke-opacity="0.45"/>
+    <text x="0" y="-4" text-anchor="middle" class="serif" font-size="22" font-weight="700" fill="#bfdbfe">100</text>
+    <text x="0" y="13" text-anchor="middle" class="mono" font-size="8.5" fill="#60a5fa" letter-spacing="1.2">DAYS ×2</text>
+    <text x="0" y="29" text-anchor="middle" class="mono" font-size="8" fill="#64748b">2025 · 2026</text>
+    <text x="0" y="62" text-anchor="middle" class="mono" font-size="10" fill="#f8fafc" font-weight="600">100 Days ×2</text>
+    <text x="0" y="76" text-anchor="middle" class="mono" font-size="9" fill="#94a3b8">08-25 &amp; 07-26</text>
+  </g>
+
+  <!-- Medal 4: 50 Days x2 -->
+  <g transform="translate(623, 114)">
+    <polygon points="0,-46 40,-23 40,23 0,46 -40,23 -40,-23" fill="#0d1024" stroke="url(#emeraldHex)" stroke-width="2"/>
+    <polygon points="0,-38 33,-19 33,19 0,38 -33,19 -33,-19" fill="none" stroke="#34d399" stroke-width="0.7" stroke-opacity="0.45"/>
+    <text x="0" y="-4" text-anchor="middle" class="serif" font-size="22" font-weight="700" fill="#a7f3d0">50</text>
+    <text x="0" y="13" text-anchor="middle" class="mono" font-size="8.5" fill="#34d399" letter-spacing="1.2">DAYS ×2</text>
+    <text x="0" y="29" text-anchor="middle" class="mono" font-size="8" fill="#64748b">2025 · 2026</text>
+    <text x="0" y="62" text-anchor="middle" class="mono" font-size="10" fill="#f8fafc" font-weight="600">50 Days ×2</text>
+    <text x="0" y="76" text-anchor="middle" class="mono" font-size="9" fill="#94a3b8">06-25 &amp; 03-26</text>
+  </g>
+
+  <!-- Medal 5: HackerRank 5-Star Python & Hackathon -->
+  <g transform="translate(795, 114)">
+    <polygon points="0,-46 40,-23 40,23 0,46 -40,23 -40,-23" fill="#0d1024" stroke="url(#crimsonHex)" stroke-width="2"/>
+    <polygon points="0,-38 33,-19 33,19 0,38 -33,19 -33,-19" fill="none" stroke="#fb7185" stroke-width="0.7" stroke-opacity="0.45"/>
+    <text x="0" y="-4" text-anchor="middle" class="serif" font-size="22" font-weight="700" fill="#fecdd3">5★</text>
+    <text x="0" y="13" text-anchor="middle" class="mono" font-size="8.5" fill="#fb7185" letter-spacing="1.2">PYTHON</text>
+    <text x="0" y="29" text-anchor="middle" class="mono" font-size="8" fill="#64748b">HACKERRANK</text>
+    <text x="0" y="62" text-anchor="middle" class="mono" font-size="10" fill="#f8fafc" font-weight="600">5★ Python Seal</text>
+    <text x="0" y="76" text-anchor="middle" class="mono" font-size="9" fill="#94a3b8">DSA &amp; C++ / PY</text>
+  </g>
+
+  <!-- Bottom Footer Strip -->
+  <path d="M 18 202 L 882 202" stroke="#1e193a" stroke-width="1"/>
+  <text x="450" y="220" text-anchor="middle" class="mono" font-size="9.5" fill="#94a3b8" letter-spacing="1">VERIFIED ARENA TELEMETRY: PYTHON · DJANGO · C++  |  HACKATHON WINNER (KRISHIMITRA AI)  |  14+ GITHUB STARS</text>
+</svg>

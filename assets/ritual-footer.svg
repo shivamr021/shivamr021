@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 105" width="900" height="105" role="img" aria-label="Sefirah Archive Footer Sigil">
+  <defs>
+    <linearGradient id="footBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#050816"/>
+      <stop offset="50%" stop-color="#0c0820"/>
+      <stop offset="100%" stop-color="#050816"/>
+    </linearGradient>
+    <linearGradient id="fadeGold" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#d4af37" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#d4af37" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#d4af37" stop-opacity="0"/>
+    </linearGradient>
+    <style>
+      .mono { font-family: 'Fira Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+      .serif { font-family: 'Cinzel', Georgia, 'Times New Roman', serif; }
+    </style>
+  </defs>
+
+  <rect width="900" height="105" rx="12" fill="url(#footBg)"/>
+  <rect x="6" y="6" width="888" height="93" rx="9" fill="none" stroke="#251d42" stroke-width="1"/>
+
+  <line x1="80" y1="22" x2="820" y2="22" stroke="url(#fadeGold)" stroke-width="0.9"/>
+
+  <!-- Central Eye Emblem -->
+  <g transform="translate(450, 22)">
+    <circle r="11" fill="#050816" stroke="#d4af37" stroke-width="1"/>
+    <path d="M -8 0 Q 0 -6 8 0 Q 0 6 -8 0 Z" fill="none" stroke="#a78bfa" stroke-width="1"/>
+    <circle r="2.2" fill="#34d399"/>
+  </g>
+
+  <text x="450" y="56" text-anchor="middle" class="serif" font-size="14" fill="#e2e8f0" letter-spacing="1.6">"Every system is an artifact; every invariant, a ritual."</text>
+  <text x="450" y="79" text-anchor="middle" class="mono" font-size="10" fill="#8A2BE2" letter-spacing="1.8">ABOVE THE GRAY FOG · SHIVAM RATHOD · SHIVAM-VISION.VERCEL.APP</text>
+</svg>
